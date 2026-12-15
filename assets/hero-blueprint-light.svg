@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" role="img" aria-label="Meet Shah — AI Engineer and Systems Architect Blueprint (Light Theme)">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F6" />
+      <stop offset="100%" stop-color="#F3F1EB" />
+    </linearGradient>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161615" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+    <pattern id="majorGridLight" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#161615" stroke-opacity="0.11" stroke-width="1" />
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes pulseL {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes orbitL {
+        to { stroke-dashoffset: -120; }
+      }
+      .dot-pulse { animation: pulseL 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .arc-flow { stroke-dasharray: 8 6; animation: orbitL 7s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="720" height="206" rx="6" fill="url(#bgLight)" />
+  <rect width="720" height="206" rx="6" fill="url(#gridLight)" />
+  <rect width="720" height="206" rx="6" fill="url(#majorGridLight)" />
+  <rect x="8" y="8" width="704" height="190" rx="4" fill="none" stroke="#161615" stroke-opacity="0.18" stroke-width="1" />
+
+  <!-- Corner drafting crosshairs -->
+  <g stroke="#4D7496" stroke-opacity="0.7" stroke-width="1">
+    <path d="M 16 24 L 26 24 M 21 19 L 21 29" />
+    <path d="M 694 24 L 704 24 M 699 19 L 699 29" />
+    <path d="M 16 182 L 26 182 M 21 177 L 21 187" />
+    <path d="M 694 182 L 704 182 M 699 177 L 699 187" />
+  </g>
+
+  <!-- Top metadata ledger -->
+  <text x="34" y="30" class="mono" font-size="12" fill="#767670" letter-spacing="1.2">PLATE 01 // ARCHITECTURAL PROFILE</text>
+  <text x="686" y="30" text-anchor="end" class="mono" font-size="12" fill="#767670" letter-spacing="1">18.52° N · 73.86° E // PUNE</text>
+  <line x1="26" y1="42" x2="694" y2="42" stroke="#161615" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Status pill (no open-to-work label) -->
+  <circle cx="36" cy="65" r="4" fill="#1B3E5E" class="dot-pulse" />
+  <text x="48" y="69" class="mono" font-size="12" fill="#4D7496" letter-spacing="1">BUILDING · PUNE / REMOTE</text>
+
+  <!-- Main identity -->
+  <text x="34" y="118" class="serif" font-size="50" font-weight="400" fill="#161615" letter-spacing="-0.8">Meet Shah</text>
+  <text x="36" y="145" class="sans" font-size="16" fill="#3F3F3C">AI Engineer · Distributed Systems · Full-Stack</text>
+
+  <!-- Right-side architectural calibration dial & isometric prism -->
+  <g transform="translate(598, 102)">
+    <line x1="-88" y1="0" x2="68" y2="0" stroke="#4D7496" stroke-opacity="0.28" stroke-width="1" />
+    <line x1="0" y1="-48" x2="0" y2="48" stroke="#4D7496" stroke-opacity="0.28" stroke-width="1" />
+    <line x1="-36" y1="-36" x2="36" y2="36" stroke="#161615" stroke-opacity="0.12" stroke-width="1" />
+    <line x1="-36" y1="36" x2="36" y2="-36" stroke="#161615" stroke-opacity="0.12" stroke-width="1" />
+
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#4D7496" stroke-opacity="0.45" stroke-width="1.1" class="arc-flow" />
+    <circle cx="0" cy="0" r="33" fill="none" stroke="#161615" stroke-opacity="0.2" stroke-width="1" />
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#1B3E5E" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2 4" />
+
+    <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#FAF9F6" fill-opacity="0.72" stroke="#161615" stroke-opacity="0.78" stroke-width="1.2" />
+    <polyline points="-19,-11 0,0 19,-11" fill="none" stroke="#4D7496" stroke-opacity="0.9" stroke-width="1" />
+    <line x1="0" y1="0" x2="0" y2="22" stroke="#4D7496" stroke-opacity="0.9" stroke-width="1" />
+
+    <circle cx="0" cy="0" r="2.8" fill="#1B3E5E" class="dot-pulse" />
+    <circle cx="0" cy="-22" r="2.1" fill="#161615" />
+    <circle cx="19" cy="11" r="2.1" fill="#4D7496" />
+    <circle cx="-19" cy="11" r="2.1" fill="#4D7496" />
+
+    <line x1="-88" y1="-3" x2="-88" y2="3" stroke="#4D7496" stroke-opacity="0.55" stroke-width="1" />
+    <text x="-82" y="-8" class="mono" font-size="9.5" fill="#767670" letter-spacing="0.8">SCALE 1:1</text>
+  </g>
+
+  <!-- Bottom ledger bar -->
+  <line x1="26" y1="163" x2="694" y2="163" stroke="#161615" stroke-opacity="0.12" stroke-width="1" />
+  <text x="34" y="184" class="mono" font-size="12" fill="#767670">VIT PUNE (<tspan fill="#161615">9.29 CGPA</tspan>)</text>
+  <text x="248" y="184" class="mono" font-size="12" fill="#767670">OMNIROUTE (<tspan fill="#161615">PR #11598/#11609</tspan>)</text>
+  <text x="686" y="184" text-anchor="end" class="mono" font-size="12" fill="#1B3E5E">MEET.IS-A.DEV ↗</text>
+</svg>

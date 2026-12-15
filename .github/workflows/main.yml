@@ -1,1 +1,61 @@
+name: Sync RSS Essays to Profile README
 
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest essays from meet.is-a.dev/rss.xml
+        run: |
+          node -e '
+          const fs = require("fs");
+          const decode = (s) => s
+            .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+            .replace(/&amp;/g, "&")
+            .replace(/&lt;/g, "<")
+            .replace(/&gt;/g, ">")
+            .replace(/&quot;/g, "\"")
+            .replace(/&#39;/g, "\x27")
+            .trim();
+
+          (async () => {
+            const res = await fetch("https://meet.is-a.dev/rss.xml");
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const xml = await res.text();
+            const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 6).map((m) => {
+              const block = m[1];
+              const title = decode(block.match(/<title>([\s\S]*?)<\/title>/)?.[1] || "");
+              const link = decode(block.match(/<link>([\s\S]*?)<\/link>/)?.[1] || "");
+              const pubDate = block.match(/<pubDate>([\s\S]*?)<\/pubDate>/)?.[1] || "";
+              const date = pubDate ? new Date(pubDate).toISOString().slice(0, 10) : "";
+              return `- \`${date}\` · [${title}](${link})`;
+            });
+
+            const readme = fs.readFileSync("README.md", "utf8");
+            const start = "<!-- BLOG-POST-LIST:START -->";
+            const end = "<!-- BLOG-POST-LIST:END -->";
+            const updated = readme.replace(
+              new RegExp(`${start}[\\s\\S]*?${end}`),
+              `${start}\n${items.join("\n")}\n${end}`
+            );
+            if (updated !== readme) {
+              fs.writeFileSync("README.md", updated);
+            }
+          })();
+          '
+
+      - name: Commit updated README if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md || (git add README.md && git commit -m "chore: sync latest essays from meet.is-a.dev/rss.xml" && git push)
