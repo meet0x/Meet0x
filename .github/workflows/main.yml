@@ -15,7 +15,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch latest essays from meet.is-a.dev/rss.xml
+      - name: Fetch latest essays from meet0x.com/rss.xml
         run: |
           node -e '
           const fs = require("fs");
@@ -29,7 +29,7 @@ jobs:
             .trim();
 
           (async () => {
-            const res = await fetch("https://meet.is-a.dev/rss.xml");
+            const res = await fetch("https://meet0x.com/rss.xml");
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             const xml = await res.text();
             const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 6).map((m) => {
@@ -58,4 +58,4 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git diff --quiet README.md || (git add README.md && git commit -m "chore: sync latest essays from meet.is-a.dev/rss.xml" && git push)
+          git diff --quiet README.md || (git add README.md && git commit -m "chore: sync latest essays from meet0x.com/rss.xml" && git push)

@@ -47,7 +47,7 @@
 
   <!-- Status pill (no open-to-work label) -->
   <circle cx="36" cy="65" r="4" fill="#7CE3B4" class="dot-pulse" />
-  <text x="48" y="69" class="mono" font-size="12" fill="#C6DCF0" letter-spacing="1">BUILDING · PUNE / REMOTE</text>
+  <text x="48" y="69" class="mono" font-size="12" fill="#C6DCF0" letter-spacing="1">BUILDING · PUNE</text>
 
   <!-- Main identity -->
   <text x="34" y="118" class="serif" font-size="50" font-weight="400" fill="#F2F7FC" letter-spacing="-0.8">Meet Shah</text>
@@ -80,6 +80,6 @@
   <!-- Bottom ledger bar -->
   <line x1="26" y1="163" x2="694" y2="163" stroke="#F2F7FC" stroke-opacity="0.14" stroke-width="1" />
   <text x="34" y="184" class="mono" font-size="12" fill="#7FA7CC">VIT PUNE (<tspan fill="#F2F7FC">9.29 CGPA</tspan>)</text>
-  <text x="248" y="184" class="mono" font-size="12" fill="#7FA7CC">OMNIROUTE (<tspan fill="#F2F7FC">PR #11598/#11609</tspan>)</text>
-  <text x="686" y="184" text-anchor="end" class="mono" font-size="12" fill="#F2F7FC">MEET.IS-A.DEV ↗</text>
+  <text x="248" y="184" class="mono" font-size="12" fill="#7FA7CC">OPEN SOURCE (<tspan fill="#F2F7FC">OMNIROUTE</tspan>)</text>
+  <text x="686" y="184" text-anchor="end" class="mono" font-size="12" fill="#F2F7FC">MEET0X.COM ↗</text>
 </svg>
