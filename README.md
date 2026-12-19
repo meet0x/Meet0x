@@ -80,12 +80,12 @@ honors = ["State 1st / 450+", "Hackspiration 2nd", "DIPEX"]
 - [`tool` System Design Capacity Calculator](https://meet.is-a.dev/tools/capacity-calculator) — `QPS, Storage, Bandwidth & Redis Cache Sizing`
 
 <!-- BLOG-POST-LIST:START -->
-- `2026-12-14` · [System Design: Google Search at Web Scale](https://meet.is-a.dev/blog/designing-google-search)
-- `2026-12-13` · [System Design: Amazon E-Commerce at Flash-Sale Scale](https://meet.is-a.dev/blog/designing-amazon-ecommerce)
-- `2026-12-12` · [System Design: Instagram Photo Feed & Media Pipeline](https://meet.is-a.dev/blog/designing-instagram-photo-feed)
-- `2026-12-11` · [System Design: Temporal & Durable Execution Engines](https://meet.is-a.dev/blog/designing-temporal-durable-execution)
-- `2026-12-10` · [System Design: Proximity Search & Geospatial Indexing](https://meet.is-a.dev/blog/designing-proximity-search-geospatial)
-- `2026-12-09` · [System Design: Real-Time Collaborative Editing (Docs & Figma)](https://meet.is-a.dev/blog/designing-realtime-collaboration)
+- `2026-12-14` · [System Design: Google Search at Web Scale](https://meet0x.com/blog/designing-google-search)
+- `2026-12-13` · [System Design: Amazon E-Commerce at Flash-Sale Scale](https://meet0x.com/blog/designing-amazon-ecommerce)
+- `2026-12-12` · [System Design: Instagram Photo Feed & Media Pipeline](https://meet0x.com/blog/designing-instagram-photo-feed)
+- `2026-12-11` · [System Design: Temporal & Durable Execution Engines](https://meet0x.com/blog/designing-temporal-durable-execution)
+- `2026-12-10` · [System Design: Proximity Search & Geospatial Indexing](https://meet0x.com/blog/designing-proximity-search-geospatial)
+- `2026-12-09` · [System Design: Real-Time Collaborative Editing (Docs & Figma)](https://meet0x.com/blog/designing-realtime-collaboration)
 <!-- BLOG-POST-LIST:END -->
 
 </details>
