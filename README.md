@@ -65,9 +65,9 @@ honors = ["State 1st / 450+", "Hackspiration 2nd", "DIPEX"]
 <summary><b>Experience, Honors & Credentials</b> — Shinde Roadlines · TechGigs · Vijayratna</summary>
 <br />
 
-- **Shinde Roadlines Pvt. Ltd.** (`Aug 2024 – Apr 2025`) — _Full-Stack Engineer & ML_: Integrated Parcel Management System cutting simulated transit delays by `40%`.
-- **TechGigs LLP** (`Jun – Jul 2024`) — _Flutter Developer Intern_: Modular REST integrations (`-35%` latency), Firebase Auth & Firestore caching (`-25%` onboarding drop-off, `-22%` DB overhead).
-- **Vijayratna Enterprises** (`Apr 2023 – Mar 2024`) — _Technical Operations & AI Automation_: Automated SOPs, invoicing & risk checks across 13 business-operations domains.
+- **Shinde Roadlines Pvt. Ltd.** (`Aug 2024 – Apr 2025`) — _Full Stack Engineer & ML Engineer_: Integrated Parcel Management System cutting simulated transit delays by `40%`.
+- **TechGigs LLP** (`Jun – Jul 2024`) — _Mobile Engineer_: Modular REST integrations (`-35%` latency), Firebase Auth & Firestore caching (`-25%` onboarding drop-off, `-22%` DB overhead).
+- **Vijayratna Enterprises** (`Apr 2023 – Mar 2024`) — _AI Engineer_: Automated SOPs, invoicing & risk checks across 13 business-operations domains.
 - **Honors & Certifications:** `1st Prize / 450+` (State-Level Project Competition) · `2nd Place` (VIT Hackspiration) · `DIPEX 2025` Finalist · Hugging Face LLM Fine-Tuning · NVIDIA DLI (Deep Learning & Transformer NLP) · Harvard CS50x · Google Gemini Certified · Forage (`Walmart / Citi / Mastercard / Tata`).
 
 </details>
