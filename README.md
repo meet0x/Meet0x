@@ -10,7 +10,7 @@
 
 <br />
 
-**[meet0x.com](https://meet0x.com)** · **[Blog](https://meet0x.com/blog)** · **[Resume ↗](https://drive.google.com/drive/folders/1xQUTthMHDokDid00l1y2SXnD6ShH6dld?usp=sharing)** · **[index.md](https://meet0x.com/index.md)** · **[LinkedIn](https://www.linkedin.com/in/meet0x)** · **[X](https://x.com/Meet0x)** · **[LeetCode](https://leetcode.com/u/Meet0)** · **[15m Call](https://calendly.com/meet6338/15-min-meeting)** &nbsp; <img src="https://komarev.com/ghpvc/?username=meet0x&label=views&color=0B2A4A&style=flat-square" alt="Profile views" align="absmiddle" />
+**[meet0x.com](https://meet0x.com)** · **[Blog](https://meet0x.com/blog)** · **[index.md](https://meet0x.com/index.md)** · **[LinkedIn](https://www.linkedin.com/in/meet0x)** · **[X](https://x.com/Meet0x)** · **[LeetCode](https://leetcode.com/u/Meet0)** · **[15m Call](https://calendly.com/meet6338/15-min-meeting)** &nbsp; <img src="https://komarev.com/ghpvc/?username=meet0x&label=views&color=0B2A4A&style=flat-square" alt="Profile views" align="absmiddle" />
 
 </div>
 
