@@ -43,9 +43,9 @@ honors = ["State 1st / 450+", "Hackspiration 2nd", "DIPEX"]
 - **[MeetKitAI](https://github.com/meet0x/MeetKitAI)** — npm-distributed AI agent, skill & workflow pack paired with async multi-agent orchestration across `50+` workers.
 - **[VendOps Harness](https://github.com/meet0x/VendOps-Agentic-Harness)** — Standalone Python agent execution harness and `vendops-ui` TypeScript console enforcing timeouts and idempotent handoffs.
 - **[App-Roadline](https://github.com/meet0x/App-Roadline)** — Production Flutter fleet client for Shinde Roadlines with per-trip P&L, OSRM routing, Nominatim geocoding & Firestore live chat.
-- **[Integrated Parcel Platform](https://github.com/meet0x/delivery_app)** — Live Flutter telemetry + Python ML route optimization cutting simulated transit delays by `40%` (_1st Prize / 450+ entries_).
+- **[Integrated Parcel Platform](https://github.com/meet0x/delivery_app)** — Live Flutter telemetry + Python ML route optimization cutting simulated transit delays by `40%` (_1st Prize / 450+ entries, DIPEX 2025 National Finalist_).
 - **[DRISHYA](https://github.com/meet0x/A-DRISHYA)** — Vectorized Pandas district rollups & Scikit-Learn anomaly detection slicing Aadhaar-scale Streamlit lag by `25%`.
-- **[Kalpataru](https://github.com/meet0x/kalpataru)** — MobileNetV2 plant-disease vision + LSTM, XGBoost & Prophet crop/market forecasting (_DIPEX 2025 National Finalist_).
+- **[Kalpataru](https://github.com/meet0x/kalpataru)** — MobileNetV2 plant-disease vision + LSTM, XGBoost & Prophet crop/market forecasting.
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Merged upstream `autoCombo` routing (`PR #11598`) & CI/Stryker mutation fixes (`PR #11609`), plus SQLite cache TTL & OAuth diagnostics.
 - **`Raikou` `[private]`** — Stdlib-only Python `3.14` autonomous coding-agent runtime (_harness-as-product_) with adaptive `PASS/FAIL` repair loop & checkpointed resume.
 - **`Nitivayu` `[private]`** — Durable SIH governance pipeline (Temporal workflows, `pgvector` semantic dedup, JWT/RBAC, 5-role PWA) routing grievances into funded research challenges.
@@ -66,7 +66,7 @@ honors = ["State 1st / 450+", "Hackspiration 2nd", "DIPEX"]
 <br />
 
 - **Shinde Roadlines Pvt. Ltd.** (`Aug 2024 – Apr 2025`) — _Full Stack Engineer & ML Engineer_: Integrated Parcel Management System cutting simulated transit delays by `40%`.
-- **TechGigs LLP** (`Jun – Jul 2024`) — _Mobile Engineer_: Modular REST integrations (`-35%` latency), Firebase Auth & Firestore caching (`-25%` onboarding drop-off, `-22%` DB overhead).
+- **TechGigs LLP** (`Jun – Jul 2024`) — _Mobile Engineer Intern_: Modular REST integrations (`-35%` latency), Firebase Auth & Firestore caching (`-25%` onboarding drop-off, `-22%` DB overhead).
 - **Vijayratna Enterprises** (`Apr 2023 – Mar 2024`) — _AI Engineer_: Automated SOPs, invoicing & risk checks across 13 business-operations domains.
 - **Honors & Certifications:** `1st Prize / 450+` (State-Level Project Competition) · `2nd Place` (VIT Hackspiration) · `DIPEX 2025` Finalist · Hugging Face LLM Fine-Tuning · NVIDIA DLI (Deep Learning & Transformer NLP) · Harvard CS50x · Google Gemini Certified · Forage (`Walmart / Citi / Mastercard / Tata`).
 
