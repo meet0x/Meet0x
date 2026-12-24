@@ -78,7 +78,7 @@
 
   <!-- Bottom ledger bar -->
   <line x1="26" y1="163" x2="694" y2="163" stroke="#161615" stroke-opacity="0.12" stroke-width="1" />
-  <text x="34" y="184" class="mono" font-size="12" fill="#767670">VIT PUNE (<tspan fill="#161615">9.29 CGPA</tspan>)</text>
+  <text x="34" y="184" class="mono" font-size="12" fill="#767670">VIT PUNE (<tspan fill="#161615">9.42 CGPA</tspan>)</text>
   <text x="248" y="184" class="mono" font-size="12" fill="#767670">OPEN SOURCE (<tspan fill="#161615">OMNIROUTE</tspan>)</text>
   <text x="686" y="184" text-anchor="end" class="mono" font-size="12" fill="#1B3E5E">MEET0X.COM ↗</text>
 </svg>

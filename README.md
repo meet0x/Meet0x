@@ -18,7 +18,7 @@
 
 Most student code stays inside `localhost:3000`. I started shipping while wiring invoicing, vendor handoffs, and risk checks inside an operating business — so when code drifts, an actual desk stalls.
 
-At **VIT Pune (`9.29 CGPA`, B.Tech IT)**, I engineer **AI verification runtimes**, **multi-agent harnesses**, and **low-latency backends** around one invariant: never ask a probabilistic model to do a deterministic engine's job.
+At **VIT Pune (`9.42 CGPA`, B.Tech IT)**, I engineer **AI verification runtimes**, **multi-agent harnesses**, and **low-latency backends** around one invariant: never ask a probabilistic model to do a deterministic engine's job.
 
 > **Currently:** Open to Summer SWE, AI Engineering & Backend roles — [book a 15m call](https://calendly.com/meet6338/15-min-meeting) or reach out at **shahmeet644@gmail.com**.
 
@@ -26,7 +26,7 @@ At **VIT Pune (`9.29 CGPA`, B.Tech IT)**, I engineer **AI verification runtimes*
 [engineer]
 name   = "Meet Shah"
 focus  = ["AI Engineering", "Distributed Systems", "Ops"]
-school = "VIT Pune · B.Tech IT (9.29 CGPA)"
+school = "VIT Pune · B.Tech IT (9.42 CGPA)"
 honors = ["State 1st / 450+", "Hackspiration 2nd", "DIPEX"]
 ```
 
