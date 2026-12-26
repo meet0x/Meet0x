@@ -42,7 +42,7 @@ honors = ["State 1st / 450+", "Hackspiration 2nd", "DIPEX"]
 - **[Zoolibots](https://github.com/meet0x/Zoolibots)** — `v4.1.0` business-operations AI platform packing `66` skills & `22` actions across MCP, CLI, Hono REST, PostgreSQL & Zod.
 - **[MeetKitAI](https://github.com/meet0x/MeetKitAI)** — npm-distributed AI agent, skill & workflow pack paired with async multi-agent orchestration across `50+` workers.
 - **[VendOps Harness](https://github.com/meet0x/VendOps-Agentic-Harness)** — Standalone Python agent execution harness and `vendops-ui` TypeScript console enforcing timeouts and idempotent handoffs.
-- **[App-Roadline](https://github.com/meet0x/App-Roadline)** — Production Flutter fleet client for Shinde Roadlines with per-trip P&L, OSRM routing, Nominatim geocoding & Firestore live chat.
+- **[Shinde Roadlines](https://github.com/meet0x/App-Roadline)** — Production Flutter fleet client for Shinde Roadlines with per-trip P&L, OSRM routing, Nominatim geocoding & Firestore live chat.
 - **[Integrated Parcel Platform](https://github.com/meet0x/delivery_app)** — Live Flutter telemetry + Python ML route optimization cutting simulated transit delays by `40%` (_1st Prize / 450+ entries, DIPEX 2025 National Finalist_).
 - **[DRISHYA](https://github.com/meet0x/A-DRISHYA)** — Vectorized Pandas district rollups & Scikit-Learn anomaly detection slicing Aadhaar-scale Streamlit lag by `25%`.
 - **[Kalpataru](https://github.com/meet0x/kalpataru)** — MobileNetV2 plant-disease vision + LSTM, XGBoost & Prophet crop/market forecasting.
